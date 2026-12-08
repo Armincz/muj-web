@@ -1,12 +1,185 @@
-<!DOCTYPE html>
-<html lang="en">
+    <!DOCTYPE html>
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Můj web</title>
+    <title>Burger Street Food</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        header {
+            padding-top: 1px;
+            padding-bottom: 1px;
+            background-color: #181d27;
+        }
+        .menu {
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 25px;
+            font-weight: 600;
+            color: #f8fafc;
+            padding: 5px 12px;
+            border-radius: 4px;
+            transition: background-color 0.2s ease;
+        }
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+            padding: 0;
+        }
+        .menu:hover {
+            color: #F97316;
+        }
+        .velkynadpis {
+            padding-bottom: 200px
+        }
+        .nadpis {
+            color: #F97316;
+            font-size: 70px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            text-align: center;
+            padding-top: 200px;
+        }
+        .podnadpis {
+            font-size: 18px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-align: center;
+            padding-top: 1px;
+            padding-bottom: 200px;
+        }
+        .podnadpisy {
+            color: #ffffff;
+            font-size: 35px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+            padding-bottom: 30px;
+        }
+        .popis {
+            text-align: center;
+            font-size: 20px;
+            padding-bottom: 100px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        .nabidka {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card {
+            width: 300px;
+            background-color: #1E293B;
+            border-radius: 12px;
+            overflow: hidden;
+            font-family: sans-serif;
+            border-style: solid;
+            border-color: #1E293B;
+            border-width: 2px;
+            border-radius: 10px;
+            transition: all 0.2s ease;
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .cardbody {
+            padding: 15px;
+        }
+        .cardheader {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .cardheader h3 {
+            margin: 0;
+            font-size: 20px;
+        }
+        .cena {
+            color: #F97316;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .cardbody p {
+            color: #94A3B8;
+            font-size: 15px;
+            margin: 0 0 15px 0;
+        }
+        .card:hover {
+            border-color: #F97316;
+            cursor: default;
+        }
+        i {
+            font-size: 15px;
+        }
+    </style>
+
 </head>
 <body>
-    <h1>Nadpis</h1>
-    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci, ipsam iste, libero excepturi sunt accusamus rem voluptate quas veritatis praesentium vero iure nobis eligendi nam fugit consequatur. Laborum, eveniet ullam!</p>
+    <header class="header" id="header">
+        <nav>
+            <ul class="mainmenu">
+                <li><a class="menu" href="#uvod">Domů</a></li>
+                <li><a class="menu" href="#o-nas">O nás</a></li>
+                <li><a class="menu" href="#listek">Nabídka</a></li>
+                <li><a class="menu" href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <h1 class="nadpis">Burgrárna</h1>
+    <p class="podnadpis">Jsme rodinná výrobna, která ctí poctivé chutě</p>
+    
+
+
+    <div class="onas" id="o-nas">
+        <h2 class="podnadpisy">O nás</h2>
+        <p class="popis">V Burgrárně věříme, že skvělý burger nepotřebuje složité triky – jen prvotřídní suroviny a trpělivost. Jsme rodinná výrobna, kde si všechno děláme po svém. Od každodenního mletí čerstvého vyzrálého hovězího přes pečení vlastních máslových briošek až po pomalu tažené domácí omáčky.</p>
+    </div>
+
+    <div class="listek"  id="listek">
+        <h2 class="podnadpisy">nabídka</h2>
+    </div>
+
+
+
+
+    <div class="nabidka">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Burger">
+        <div class="cardbody">
+            <div class="cardheader">
+                <h3>Burger</h3>
+                <div class="cena">229 Kč</div>
+            </div>
+            <p>Hovězí maso, cheddar, slanina a naší domací omáčka.</p>
+        </div>
+    </div>
+
+
+</div>
+
 </body>
 </html>
