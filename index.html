@@ -4,21 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Burger Street Food</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #121212;
+            background: linear-gradient(180deg, #F97316, #2c2d31);
             color: #ffffff;
-            
         }
         html {
             scroll-behavior: smooth;
         }
         header {
-            padding-top: 1px;
-            padding-bottom: 1px;
-            background-color: #181d27;
+            padding-left: 20px;
+            padding-top: 5px;
         }
         .menu {
             text-decoration: none;
@@ -39,6 +36,12 @@
         .menu:hover {
             color: #F97316;
         }
+        .img-back {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("C:/Users/micro/Documents/VS Code/Screenshot_20261208_172045_Gallery.jpg");
+            background-size: cover;
+            background-position: center;
+            border-radius: 25px;;
+        }
         .velkynadpis {
             padding-bottom: 200px
         }
@@ -50,7 +53,7 @@
             letter-spacing: 1px;
             margin-bottom: 20px;
             text-align: center;
-            padding-top: 200px;
+            padding-top: 170px;
         }
         .podnadpis {
             font-size: 18px;
@@ -60,6 +63,7 @@
             text-align: center;
             padding-top: 1px;
             padding-bottom: 200px;
+            
         }
         .podnadpisy {
             color: #ffffff;
@@ -68,14 +72,22 @@
             text-transform: uppercase;
             letter-spacing: 1px;
             text-align: center;
-            padding-bottom: 30px;
+            padding-bottom: 12px;
+            padding-top: 12px;
         }
         .popis {
             text-align: center;
             font-size: 20px;
-            padding-bottom: 100px;
+            padding-bottom: 40px;
             padding-left: 20px;
             padding-right: 20px;
+        }
+        .par {
+            height: 400px;
+            padding-left: 20px;
+            border-radius: 70px;
+            display: block;
+            margin: auto;
         }
         .nabidka {
             max-width: 1200px;
@@ -137,10 +149,11 @@
 
 </head>
 <body>
+    <div class="img-back">
     <header class="header" id="header">
         <nav>
             <ul class="mainmenu">
-                <li><a class="menu" href="#uvod">Domů</a></li>
+                <li><a class="menu" href="#domu">Domů</a></li>
                 <li><a class="menu" href="#o-nas">O nás</a></li>
                 <li><a class="menu" href="#listek">Nabídka</a></li>
                 <li><a class="menu" href="#kontakt">Kontakt</a></li>
@@ -149,14 +162,15 @@
     </header>
 
     
-    <h1 class="nadpis">Burgrárna</h1>
+    <h1 class="nadpis" id="domu">Burgrárna</h1>
     <p class="podnadpis">Jsme rodinná výrobna, která ctí poctivé chutě</p>
-    
+    </div>
 
 
     <div class="onas" id="o-nas">
         <h2 class="podnadpisy">O nás</h2>
         <p class="popis">V Burgrárně věříme, že skvělý burger nepotřebuje složité triky – jen prvotřídní suroviny a trpělivost. Jsme rodinná výrobna, kde si všechno děláme po svém. Od každodenního mletí čerstvého vyzrálého hovězího přes pečení vlastních máslových briošek až po pomalu tažené domácí omáčky.</p>
+        <img src="C:/Users/micro/Documents/VS Code/Screenshot_20261208_174302_Gallery.jpg" alt="Manželský pár" class="par">
     </div>
 
     <div class="listek"  id="listek">
