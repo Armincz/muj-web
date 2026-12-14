@@ -1,179 +1,38 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styly.css">
     <title>Burger Street Food</title>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background: linear-gradient(180deg, #F97316, #2c2d31);
-            color: #ffffff;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        header {
-            padding-left: 20px;
-            padding-top: 5px;
-        }
-        .menu {
-            text-decoration: none;
-            cursor: pointer;
-            font-size: 25px;
-            font-weight: 600;
-            color: #f8fafc;
-            padding: 5px 12px;
-            border-radius: 4px;
-            transition: background-color 0.2s ease;
-        }
-        ul {
-            display: flex;
-            list-style: none;
-            gap: 15px;
-            padding: 0;
-        }
-        .menu:hover {
-            color: #F97316;
-        }
-        .img-back {
-            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("Screenshot_20261208_172045_Gallery.jpg");
-            background-size: cover;
-            background-position: center;
-            border-radius: 25px;;
-        }
-        .velkynadpis {
-            padding-bottom: 200px
-        }
-        .nadpis {
-            color: #F97316;
-            font-size: 70px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-            text-align: center;
-            padding-top: 170px;
-        }
-        .podnadpis {
-            font-size: 18px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            text-align: center;
-            padding-top: 1px;
-            padding-bottom: 200px;
-            
-        }
-        .podnadpisy {
-            color: #ffffff;
-            font-size: 35px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            text-align: center;
-            padding-bottom: 12px;
-            padding-top: 12px;
-        }
-        .popis {
-            text-align: center;
-            font-size: 20px;
-            padding-bottom: 40px;
-            padding-left: 20px;
-            padding-right: 20px;
-        }
-        .par {
-            height: 400px;
-            padding-left: 20px;
-            border-radius: 70px;
-            display: block;
-            margin: auto;
-        }
-        .nabidka {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            justify-content: center;
-        }
-        .card {
-            width: 300px;
-            background-color: #1E293B;
-            border-radius: 12px;
-            overflow: hidden;
-            font-family: sans-serif;
-            border-style: solid;
-            border-color: #1E293B;
-            border-width: 2px;
-            border-radius: 10px;
-            transition: all 0.2s ease;
-        }
-        .card img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-        .cardbody {
-            padding: 15px;
-        }
-        .cardheader {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 8px;
-        }
-        .cardheader h3 {
-            margin: 0;
-            font-size: 20px;
-        }
-        .cena {
-            color: #F97316;
-            font-weight: bold;
-            font-size: 20px;
-        }
-        .cardbody p {
-            color: #94A3B8;
-            font-size: 15px;
-            margin: 0 0 15px 0;
-        }
-        .card:hover {
-            border-color: #F97316;
-            cursor: default;
-        }
-        i {
-            font-size: 15px;
-        }
-    </style>
-
+    
 </head>
 <body>
     <div class="img-back">
     <header class="header" id="header">
         <nav>
-            <ul class="mainmenu">
-                <li><a class="menu" href="#domu">Domů</a></li>
-                <li><a class="menu" href="#o-nas">O nás</a></li>
-                <li><a class="menu" href="#listek">Nabídka</a></li>
-                <li><a class="menu" href="#kontakt">Kontakt</a></li>
-            </ul>
+            <div class="mainmenu">
+                <a class="menu" href="burger.html">Domů</a>
+                <a class="menu" href="burger-onas.html">O nás</a>
+                <a class="menu" href="burger-nabidka.html">Nabídka</a>
+                <a class="menu" href="burger-kontakty.html">Kontakt</a>
+            </div>
         </nav>
     </header>
 
     
-    <h1 class="nadpis" id="domu">Burgrárna</h1>
+    <h1 class="nadpis">Burgrárna</h1>
     <p class="podnadpis">Jsme rodinná výrobna, která ctí poctivé chutě</p>
     </div>
 
 
-    <div class="onas" id="o-nas">
-        <h2 class="podnadpisy">O nás</h2>
-        <p class="popis">V Burgrárně věříme, že skvělý burger nepotřebuje složité triky – jen prvotřídní suroviny a trpělivost. Jsme rodinná výrobna, kde si všechno děláme po svém. Od každodenního mletí čerstvého vyzrálého hovězího přes pečení vlastních máslových briošek až po pomalu tažené domácí omáčky.</p>
+    <div class="onas">
+        <h2 class="podnadpisy" id="onas">O nás</h2>
+        <p class="popis">Jsme rodinná burgrárna postavená na poctivých surovinách, výrazných chutích a uvolněné atmosféře. Každý burger skládáme tak, aby držel pohromadě od prvního po poslední sousto – od šťavnatého masa přes čerstvou zeleninu až po křupavé hranolky. Zakládáme si na tom, co si dokážeme připravit sami. Proto u nás najdete nejen vyladěné receptury na burgery a toasty, ale i vlastní domácí omáčky a osvěžující limonády, které si můžete dát na místě nebo odnést s sebou.</p>
         <img src="Screenshot_20261208_174302_Gallery.jpg" alt="Manželský pár" class="par">
     </div>
 
-    <div class="listek"  id="listek">
+    <div class="listek">
         <h2 class="podnadpisy">nabídka</h2>
     </div>
 
@@ -182,18 +41,103 @@
 
     <div class="nabidka">
     <div class="card">
-        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Burger">
+        <img src="burgerj.jpeg" alt="Clasic Burger Menu">
         <div class="cardbody">
             <div class="cardheader">
-                <h3>Burger</h3>
-                <div class="cena">229 Kč</div>
+                <h3>Clasic Burger Menu</h3>
+                <div class="cena">319Kč</div>
             </div>
-            <p>Hovězí maso, cheddar, slanina a naší domací omáčka.</p>
+            <p>Hovězí maso, cheddar, zelenina, domácí hranolky a naše domácí omáčka.</p>
         </div>
     </div>
 
+    <div class="card">
+        <img src="burger2.jpeg" alt="Coleslaw Burger Menu">
+        <div class="cardbody">
+            <div class="cardheader">
+                <h3>Coleslaw Burger Menu</h3>
+                <div class="cena">299Kč</div>
+            </div>
+            <p>Kuřecí strips, sýr, coleslaw, zelenina, domácí hranolky a naše domácí omáčka.</p>
+        </div>
+    </div>
 
-</div>
+    <div class="card">
+        <img src="Toast.jpeg" alt="BBQ Toast Menu">
+        <div class="cardbody">
+            <div class="cardheader">
+                <h3>BBQ Toast Menu</h3>
+                <div class="cena">279Kč</div>
+            </div>
+            <p>Uzené hovězí maso, sýr, karamelizovaná cibulka a BBQ omáčka, domácí hranolky.</p>
+        </div>
+    </div>
 
+    <div class="card">
+        <img src="C:\Users\micro\Documents\VS Code\muj-web\Burger3.jpeg" alt="Burger s Trhaným Masem Menu">
+        <div class="cardbody">
+            <div class="cardheader">
+                <h3>Burger s Trhaným Masem Menu</h3>
+                <div class="cena">319Kč</div>
+            </div>
+            <p>Trhané vepřové maso, čedar, křupavá cibulka, domácí hranolky a naše domácí omáčka.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\Users\micro\Documents\VS Code\muj-web\omáčka.jpeg" alt="Domácí omáčka">
+        <div class="cardbody">
+            <div class="cardheader">
+                <h3>Domácí Omáčka</h3>
+                <div class="cena">109Kč</div>
+            </div>
+            <p>Dijonská hořčice, med, kurkuma, pažitka a petrželka.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="C:\Users\micro\Documents\VS Code\muj-web\limo.jpeg" alt="Domácí limonáda">
+        <div class="cardbody">
+            <div class="cardheader">
+                <h3>Domácí Limonáda</h3>
+                <div class="cena">89Kč</div>
+            </div>
+            <p>Maliny, lístky máty a plátek citronu.</p>
+        </div>
+    </div>
+    </div>
+
+
+    <h2 class="podnadpisy">kontakt</h2>
+    
+
+    <div class="dva-boxy">
+    <ul class="box1">
+        <li class="kontakt">Telefoní číslo: 775 913 687</li>
+        <li class="kontakt">E-mail: burgrarna@podnik.cz</li>
+        <li class="kontakt">Adresa: Koterovská 45, Plzeň 326 00</li>
+        <li class="kontakt">Sociální sítě: Ig Domácí_Burgry, tt Poctivé_Burgry</li>
+    </ul>
+    
+
+    <ul class="box2">
+        <li class="den"><span>Pondělí</span><span class="doba">11:00 – 16:00</span></li>
+        <li class="den"><span>Úterý</span><span class="doba">11:00 – 16:00</span></li>
+        <li class="den"><span>Středa</span><span class="doba">11:00 – 16:00</span></li>
+        <li class="den"><span>Čtvrtek</span><span class="doba zavreno">Zavřeno</span></li>
+        <li class="den"><span>Pátek</span><span class="doba">12:00 – 18:00</span></li>
+        <li class="den"><span>Sobota</span><span class="doba">11:00 – 16:00</span></li>
+        <li class="den"><span>Neděle</span><span class="doba zavreno">Zavřeno</span></li>
+    </ul>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Burgrárna</p>
+            <nav>
+                <a href="/kontakt">Kontakt</a>
+                <a href="/ochrana-udaju">Ochrana údajů</a>
+            </nav>
+    </footer>
 </body>
 </html>
